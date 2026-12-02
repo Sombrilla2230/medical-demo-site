@@ -1,0 +1,3 @@
+# Netlify reads this when the site is imported from GitHub. Plain HTML, no build step.
+[build]
+  publish = "public"
