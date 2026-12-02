@@ -221,7 +221,7 @@ dialog.book::backdrop{background:rgba(22,38,42,.55)}
 .slot{min-height:44px;padding:8px 14px;border:2px solid var(--teal);border-radius:var(--radius);background:#fff;color:var(--teal);font-family:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
 .slot:hover{background:var(--sage-50)}
 .slot[aria-pressed="true"]{background:var(--teal);color:#fff}
-.book-done{display:none;background:var(--sage-50);border-radius:12px;padding:18px;margin-top:8px}
+.book-done{display:none;background:var(--sage-50);border-radius:12px;padding:18px;margin-bottom:14px}
 .book-done.show{display:block}
 @media (max-width:600px){
   .utility .wrap > span:last-child{display:none}

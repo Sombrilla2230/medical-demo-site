@@ -394,8 +394,8 @@
   </div>
   <div class="book-body">
     <span class="book-tag">Demo: the clinic's own HotDoc widget opens here</span>
-    <div id="pracs"></div>
     <div class="book-done" id="book-done" role="status" aria-live="polite"></div>
+    <div id="pracs"></div>
     <p class="fineprint">Prefer to talk to someone? Call <a href="tel:+61255506262" data-track="call">02 5550 6262</a>.</p>
   </div>
 </dialog>
@@ -423,7 +423,7 @@
       box.innerHTML='<b>'+d[0]+'</b><small>'+d[1]+' · Next available '+t[0].toLowerCase()+'</small><div class="slots"></div>';
       [t[1],t[2]].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='slot';b.textContent=t[0]+' '+s;b.setAttribute('aria-pressed','false');
         b.addEventListener('click',function(){pracs.querySelectorAll('.slot').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
-          done.innerHTML='<strong>'+d[0]+', '+t[0].toLowerCase()+' at '+s+'</strong><br>On the live site HotDoc now asks for the patient\'s details and confirms by text message. Nothing has been booked in this demo.';done.classList.add('show');track('booking_slot_select',{practitioner:d[0]})});
+          done.innerHTML='<strong>'+d[0]+', '+t[0].toLowerCase()+' at '+s+'</strong><br>On the live site HotDoc now asks for the patient\'s details and confirms by text message. Nothing has been booked in this demo.';done.classList.add('show');done.scrollIntoView({block:'nearest',behavior:'smooth'});track('booking_slot_select',{practitioner:d[0]})});
         box.querySelector('.slots').appendChild(b)});
       pracs.appendChild(box);
     });
