@@ -1,0 +1,7 @@
+/pitch/*
+  X-Robots-Tag: noindex, nofollow
+/pitch
+  X-Robots-Tag: noindex, nofollow
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -1,3 +1,445 @@
-<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Saltbush Medical (demo)</title>
-<style>body{font:18px/1.5 system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;color:#1b2b2a;background:#fff}p{max-width:30ch;text-align:center}</style></head>
-<body><p><strong>Saltbush Medical</strong><br>Demo site is being built. Check back shortly.</p></body></html>
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saltbush Medical | Family GP in Marrickville, Sydney | Book online</title>
+<meta name="description" content="Saltbush Medical is a family GP clinic in Marrickville, Sydney. Open 7 days, new patients welcome, children under 16 bulk billed. Book online any time with HotDoc or call 02 5550 6262.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1D5C57">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saltbush Medical, family GPs in Marrickville">
+<meta property="og:description" content="Open 7 days. New patients welcome. Book online any time.">
+<meta property="og:image" content="og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231D5C57'/%3E%3Cpath d='M20 9c-5 6-7 11-7 15a7 7 0 0 0 14 0c0-4-2-9-7-15z' fill='%23E3ECE4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"MedicalClinic","@id":"#clinic","name":"Saltbush Medical","description":"Family GP clinic in Marrickville, Sydney. General practice, children's health, women's and men's health, skin checks, care plans, vaccinations and telehealth.","telephone":"+61255506262","url":"https://saltbush-demo.netlify.app/","image":"og.jpg","priceRange":"$$",
+"address":{"@type":"PostalAddress","streetAddress":"Shop 4, 18 Sample Street","addressLocality":"Marrickville","addressRegion":"NSW","postalCode":"2204","addressCountry":"AU"},
+"areaServed":["Marrickville","Dulwich Hill","Sydenham","Petersham","Enmore","Tempe","St Peters"],
+"isAcceptingNewPatients":true,"medicalSpecialty":"PrimaryCare",
+"availableService":[{"@type":"MedicalProcedure","name":"Skin checks"},{"@type":"MedicalProcedure","name":"Childhood immunisation"},{"@type":"MedicalProcedure","name":"Health assessments"}],
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"19:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:30","closes":"16:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"13:00"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does Saltbush Medical bulk bill?","acceptedAnswer":{"@type":"Answer","text":"Yes for children under 16, concession card holders and DVA card holders. Other patients pay a private fee and get the Medicare rebate back on the day."}},
+{"@type":"Question","name":"Are you taking new patients?","acceptedAnswer":{"@type":"Answer","text":"Yes. New patients are welcome with every GP. Book online with HotDoc or call 02 5550 6262."}},
+{"@type":"Question","name":"Can I book a GP appointment online?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can book online 24 hours a day through HotDoc, including same-day appointments when they are free."}}]}
+]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></symbol>
+  <symbol id="i-child" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2M9 13l3 3 3-3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v3H9z"/><path d="M6 5H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-1"/><path d="M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-mind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3-8-6-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 5-4 8-8 11z"/><path d="M9 11h6"/></symbol>
+  <symbol id="i-woman" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="9" r="5"/><path d="M12 14v8M9 19h6"/></symbol>
+  <symbol id="i-man" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="5"/><path d="M14 10l6-6M15 4h5v5"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-4 5-6 8.5-6 11a6 6 0 0 0 12 0c0-2.5-2-6-6-11z"/></symbol>
+</svg>
+
+<div class="demo">Demo website by Sombrilla Digital. Saltbush Medical, its doctors and its details are fictional.</div>
+
+<div class="utility">
+  <div class="wrap">
+    <span class="open"><span class="dot" aria-hidden="true"></span><span id="open-now">Open 7 days. New patients welcome.</span></span>
+    <span>Call <a href="tel:+61255506262" data-track="call">02 5550 6262</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Saltbush Medical home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1D5C57"/><path d="M20 8c-5.5 6.5-7.5 11.5-7.5 15.5a7.5 7.5 0 0 0 15 0C27.5 19.5 25.5 14.5 20 8z" fill="#E3ECE4"/><path d="M20 15v16M20 21l-3.5-3M20 25l3.5-3" stroke="#1D5C57" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span><b>Saltbush Medical</b><small>Marrickville GP</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#doctors">Our doctors</a>
+      <a href="#fees">Fees</a>
+      <a href="#visit">Visit us</a>
+      <button class="btn btn--primary" type="button" data-book>Book online</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Family GP in Marrickville</span>
+      <h1 id="hero-title"><span class="lead-in">A GP who knows you,</span> <span class="accent">close to home.</span></h1>
+      <p class="lede">Unhurried appointments for the whole family, seven days a week. Book online any time, including same-day appointments when they're free.</p>
+      <div class="btn-row">
+        <button class="btn btn--primary" type="button" data-book><svg aria-hidden="true"><use href="#i-cal"/></svg>Book online</button>
+        <a class="btn btn--secondary" href="tel:+61255506262" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 02 5550 6262</a>
+      </div>
+      <ul class="hero-notes">
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>Under 16s bulk billed</li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>Open 7 days</li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>On-site pathology</li>
+      </ul>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero-960.webp" srcset="img/hero-480.webp 480w, img/hero-960.webp 960w" sizes="(max-width:900px) 92vw, 520px" width="960" height="1200" alt="A Saltbush Medical GP talking with a patient in a bright consulting room" fetchpriority="high">
+      <div class="badge-card"><b>Same-day appointments</b>Most weekdays. Book online or call.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight" aria-label="Clinic at a glance" style="padding-top:0">
+  <div class="wrap">
+    <div class="quick">
+      <div><h3>Opening hours</h3><p>Mon to Fri 8am to 7pm<br>Sat 8.30am to 4pm<br>Sun 9am to 1pm</p></div>
+      <div><h3>Bulk billing</h3><p>Children under 16, concession and DVA card holders. <a href="#fees">See fees</a></p></div>
+      <div><h3>Find us</h3><p>Shop 4, 18 Sample Street, Marrickville. Free parking at the back.</p></div>
+      <div><h3>New patients</h3><p>Welcome with every GP. Bring your Medicare card. <a href="#new">What to expect</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sage" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Services</span>
+      <h2 id="services-title"><span class="lead-in">Everyday care for every age,</span> <span class="accent">under one roof.</span></h2>
+      <p class="lede">From a sore throat to a long&#8209;term care plan, our GPs and practice nurse look after the whole family.</p>
+    </div>
+    <div class="services">
+      <article class="service service--feature" id="general">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>
+        <h3>General and family health</h3>
+        <p>Check-ups, illness, injuries, prescriptions, referrals and medical certificates.</p>
+        <button class="btn btn--light" type="button" data-book style="align-self:flex-start;margin-top:8px">Book a GP</button>
+      </article>
+      <article class="service" id="children">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-child"/></svg></span>
+        <h3>Children's health</h3>
+        <p>Baby checks, childhood immunisations and growth checks. Under 16s are bulk billed.</p>
+        <a href="#" data-book>Book for your child</a>
+      </article>
+      <article class="service" id="skin">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>
+        <h3>Skin checks</h3>
+        <p>Full skin checks with a dermatoscope, and minor skin procedures on site.</p>
+        <a href="#" data-book>Book a skin check</a>
+      </article>
+      <article class="service" id="womens">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-woman"/></svg></span>
+        <h3>Women's health</h3>
+        <p>Cervical screening, contraception, pregnancy care and menopause support.</p>
+        <a href="#" data-book>Book an appointment</a>
+      </article>
+      <article class="service" id="mens">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-man"/></svg></span>
+        <h3>Men's health</h3>
+        <p>Heart health, prostate questions, sleep, stress and routine check-ups.</p>
+        <a href="#" data-book>Book an appointment</a>
+      </article>
+      <article class="service" id="care-plans">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-plan"/></svg></span>
+        <h3>Chronic condition care</h3>
+        <p>GP management plans for diabetes, asthma, heart and other long&#8209;term conditions.</p>
+        <a href="#" data-book>Book a longer visit</a>
+      </article>
+      <article class="service" id="mental-health">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-mind"/></svg></span>
+        <h3>Mental health</h3>
+        <p>Time to talk, and mental health treatment plans with referral to a psychologist.</p>
+        <a href="#" data-book>Book a longer visit</a>
+      </article>
+      <article class="service" id="vaccines">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-plane"/></svg></span>
+        <h3>Vaccines and travel</h3>
+        <p>Flu, COVID-19, whooping cough and travel vaccines, with advice before you go.</p>
+        <a href="#" data-book>Book a vaccine</a>
+      </article>
+      <article class="service" id="telehealth">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-video"/></svg></span>
+        <h3>Telehealth</h3>
+        <p>Phone and video appointments for patients we've seen in person in the last 12 months.</p>
+        <a href="#" data-book>Book telehealth</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Who we look after</span>
+      <h2 id="who-title"><span class="lead-in">However you come to us,</span> <span class="accent">we'll make it easy.</span></h2>
+    </div>
+    <div class="cards3">
+      <article class="pcard">
+        <img src="img/phone-480.webp" srcset="img/phone-480.webp 480w, img/phone-960.webp 960w" sizes="(max-width:900px) 92vw, 360px" width="480" height="600" alt="A woman booking a GP appointment on her phone at home" loading="lazy">
+        <div><h3>New to the area</h3><p>Choose a GP, pick a time and get a text to confirm. Your first visit is longer so we can get to know you.</p><button class="btn btn--secondary" type="button" data-book>Book a first visit</button></div>
+      </article>
+      <article class="pcard">
+        <img src="img/kids-480.webp" srcset="img/kids-480.webp 480w, img/kids-960.webp 960w" sizes="(max-width:900px) 92vw, 360px" width="480" height="600" alt="A GP crouching to talk with a young girl sitting on her mother's lap" loading="lazy">
+        <div><h3>Parents and kids</h3><p>Bulk billed for under 16s, with immunisations and baby checks done by GPs who are good with children.</p><button class="btn btn--secondary" type="button" data-book>Book for your child</button></div>
+      </article>
+      <article class="pcard">
+        <img src="img/skin-480.webp" srcset="img/skin-480.webp 480w, img/skin-960.webp 960w" sizes="(max-width:900px) 92vw, 360px" width="480" height="600" alt="A doctor checking a patient's arm with a dermatoscope during a skin check" loading="lazy">
+        <div><h3>Over 45 and staying well</h3><p>Skin checks, heart checks, health assessments and care plans, with our nurse and your GP working together.</p><button class="btn btn--secondary" type="button" data-book>Book a health check</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--plum dark" aria-labelledby="numbers-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Saltbush at a glance</span>
+      <h2 id="numbers-title"><span class="lead-in">Here when you need us,</span> <span class="accent">seven days a week.</span></h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>7 days</b><span>Open every day, including Sunday mornings</span></div>
+      <div class="stat"><b>4 GPs</b><span>Plus a practice nurse, all taking new patients</span></div>
+      <div class="stat"><b>24/7</b><span>Online booking, even when we're closed</span></div>
+      <div class="stat"><b>On site</b><span>Pathology collection, so no second trip</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="new" aria-labelledby="new-title">
+  <div class="wrap split">
+    <img src="img/reception-960.webp" srcset="img/reception-480.webp 480w, img/reception-960.webp 960w" sizes="(max-width:900px) 92vw, 540px" width="960" height="768" alt="The bright reception and waiting area at Saltbush Medical" loading="lazy">
+    <div>
+      <span class="kicker">Your first visit</span>
+      <h2 id="new-title"><span class="lead-in">New patient?</span> <span class="accent">Here's what to bring.</span></h2>
+      <ul class="checklist">
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg><span>Your Medicare card, and any concession or DVA card</span></li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg><span>A list of the medicines you take, or the boxes</span></li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg><span>Recent test results or letters from other doctors</span></li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg><span>Arrive 10 minutes early to fill in a short form</span></li>
+      </ul>
+      <div class="btn-row"><button class="btn btn--primary" type="button" data-book><svg aria-hidden="true"><use href="#i-cal"/></svg>Book a first visit</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sage" id="doctors" aria-labelledby="doctors-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Our team</span>
+      <h2 id="doctors-title"><span class="lead-in">Meet the GPs</span> <span class="accent">and our practice nurse.</span></h2>
+    </div>
+    <div class="team">
+      <article class="doc">
+        <img src="img/hero-480.webp" width="480" height="600" alt="Dr Hannah Reid" loading="lazy">
+        <h3>Dr Hannah Reid</h3>
+        <div class="role">General Practitioner, FRACGP</div>
+        <p>Interests in women's health, skin checks and family medicine.</p>
+        <button class="btn btn--secondary" type="button" data-book data-doc="Dr Hannah Reid">Book with Hannah</button>
+      </article>
+      <article class="doc">
+        <img src="img/kids-480.webp" width="480" height="600" alt="Dr Arjun Mehta" loading="lazy">
+        <h3>Dr Arjun Mehta</h3>
+        <div class="role">General Practitioner, FRACGP</div>
+        <p>Interests in children's health, immunisation and men's health.</p>
+        <button class="btn btn--secondary" type="button" data-book data-doc="Dr Arjun Mehta">Book with Arjun</button>
+      </article>
+      <article class="doc">
+        <img src="img/women-480.webp" width="480" height="600" alt="Dr Mei Lin Zhou" loading="lazy">
+        <h3>Dr Mei Lin Zhou</h3>
+        <div class="role">General Practitioner, FRACGP</div>
+        <p>Interests in women's health, mental health and care plans.</p>
+        <button class="btn btn--secondary" type="button" data-book data-doc="Dr Mei Lin Zhou">Book with Mei Lin</button>
+      </article>
+      <article class="doc">
+        <img src="img/nurse-480.webp" width="480" height="600" alt="Kate Doyle, practice nurse" loading="lazy">
+        <h3>Kate Doyle</h3>
+        <div class="role">Registered Nurse</div>
+        <p>Health assessments, vaccinations, wound care and care plan reviews.</p>
+        <button class="btn btn--secondary" type="button" data-book data-doc="Practice nurse">Book with Kate</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="comments-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">What patients say about visiting us</span>
+      <h2 id="comments-title"><span class="lead-in">Small things,</span> <span class="accent">done well.</span></h2>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote"><p>"Booked on my phone before work and got a time that same afternoon."</p><footer>Priya, Dulwich Hill</footer></blockquote>
+      <blockquote class="quote"><p>"Reception remembered my kids' names. The waiting room is calm, even on a Saturday."</p><footer>Tom, Marrickville</footer></blockquote>
+      <blockquote class="quote"><p>"Easy parking out the back, and the reminder text meant I didn't forget."</p><footer>Margaret, Tempe</footer></blockquote>
+    </div>
+    <p class="fineprint">Sample comments for this demo. They are about booking and service only, as Ahpra rules don't allow testimonials about clinical care.</p>
+  </div>
+</section>
+
+<section class="section section--sage" id="fees" aria-labelledby="fees-title">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <span class="kicker">Fees</span>
+      <h2 id="fees-title"><span class="lead-in">Clear fees,</span> <span class="accent">before you book.</span></h2>
+      <p class="lede">We bulk bill children under 16, concession card holders and DVA card holders. Everyone else pays a private fee and gets the Medicare rebate back on the day, straight to their card.</p>
+      <div class="btn-row"><button class="btn btn--primary" type="button" data-book>Book online</button></div>
+    </div>
+    <div>
+      <table class="fees">
+        <caption class="sr-only">Sample private fees</caption>
+        <thead><tr><th scope="col">Appointment</th><th scope="col">Private fee</th></tr></thead>
+        <tbody>
+          <tr><td>Standard visit, up to 20 minutes</td><td>$95</td></tr>
+          <tr><td>Long visit, 20 to 40 minutes</td><td>$165</td></tr>
+          <tr><td>Telehealth, standard</td><td>$85</td></tr>
+          <tr><td>Under 16s, concession, DVA</td><td>Bulk billed</td></tr>
+        </tbody>
+      </table>
+      <p class="fineprint">Sample fees for this demo. Your Medicare rebate depends on the appointment type and is shown on your receipt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Questions</span>
+      <h2 id="faq-title">Common questions</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Does Saltbush Medical bulk bill?</summary><div>Yes for children under 16, concession card holders and DVA card holders. Other patients pay a private fee and get the Medicare rebate back on the day. <a href="#fees">See our fees</a>.</div></details>
+      <details><summary>Are you taking new patients?</summary><div>Yes. Every GP at Saltbush Medical is taking new patients. Book a first visit online or call 02 5550 6262.</div></details>
+      <details><summary>How do I book an appointment?</summary><div>Book online any time with HotDoc. You pick a GP and a time, and get a text to confirm. You can also call reception on 02 5550 6262 during opening hours.</div></details>
+      <details><summary>Can I see a GP today?</summary><div>We keep same-day appointments free on most weekdays. Book online early in the day to see what's free, or call us.</div></details>
+      <details><summary>Do you offer telehealth?</summary><div>Yes, by phone or video, for patients we've seen in person in the last 12 months. That is a Medicare rule for most telehealth visits.</div></details>
+      <details><summary>What if it's an emergency?</summary><div>Call <a href="tel:000">000</a> for an ambulance in an emergency. When we're closed, you can call healthdirect on <a href="tel:1800022222">1800 022 222</a> for advice from a registered nurse, any time.</div></details>
+      <details><summary>Do you have interpreters?</summary><div>Yes. We book a free phone interpreter through TIS National. Let reception know when you book.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sage" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit">
+    <div>
+      <span class="kicker">Visit us</span>
+      <h2 id="visit-title"><span class="lead-in">Find us</span> <span class="accent">in Marrickville.</span></h2>
+      <p><strong>Shop 4, 18 Sample Street, Marrickville NSW 2204</strong><br>Free patient parking at the back. Step-free entry and an accessible toilet. Close to Marrickville station and the 423 and 426 buses.</p>
+      <table class="hours" aria-label="Opening hours">
+        <tr><td>Monday to Friday</td><td>8am to 7pm</td></tr>
+        <tr><td>Saturday</td><td>8.30am to 4pm</td></tr>
+        <tr><td>Sunday</td><td>9am to 1pm</td></tr>
+        <tr><td>Public holidays</td><td>Closed</td></tr>
+      </table>
+      <div class="btn-row">
+        <button class="btn btn--primary" type="button" data-book>Book online</button>
+        <a class="btn btn--secondary" href="tel:+61255506262" data-track="call">Call 02 5550 6262</a>
+      </div>
+    </div>
+    <div class="mapbox" role="img" aria-label="Map placeholder showing the clinic in Marrickville">
+      <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="420" fill="#E3ECE4"/><g stroke="#fff" stroke-width="14" fill="none"><path d="M-10 120h620M-10 300h620M140-10v440M420-10v440"/></g><g stroke="#fff" stroke-width="6" fill="none"><path d="M-10 210h620M280-10v440M-10 30l620 380"/></g><rect x="160" y="140" width="100" height="60" rx="6" fill="#B9CDBE"/><rect x="440" y="320" width="120" height="80" rx="6" fill="#B9CDBE"/><circle cx="520" cy="60" r="34" fill="#B9CDBE"/></svg>
+      <span class="pin">Saltbush Medical</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--plum dark" aria-labelledby="urgent-title">
+  <div class="wrap">
+    <h2 id="urgent-title"><span class="lead-in">Need help now?</span> <span class="accent">Here's who to call.</span></h2>
+    <div class="urgent">
+      <div>Emergency<b><a href="tel:000">000</a></b>Ambulance, police or fire</div>
+      <div>healthdirect, 24/7<b><a href="tel:1800022222">1800 022 222</a></b>Advice from a registered nurse</div>
+      <div>Lifeline, 24/7<b><a href="tel:131114">13 11 14</a></b>Crisis support</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p style="color:#fff;font-weight:600;font-size:1.15rem;margin-bottom:6px">Saltbush Medical</p>
+        <p>Shop 4, 18 Sample Street, Marrickville NSW 2204<br><a href="tel:+61255506262">02 5550 6262</a></p>
+        <p>ABN 00 000 000 000 (demo)</p>
+      </div>
+      <div><h3>Clinic</h3><ul><li><a href="#services">Services</a></li><li><a href="#doctors">Our doctors</a></li><li><a href="#fees">Fees</a></li><li><a href="#faq">Questions</a></li></ul></div>
+      <div><h3>Patients</h3><ul><li><a href="#" data-book>Book online</a></li><li><a href="#new">New patients</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Feedback and complaints</a></li></ul></div>
+    </div>
+    <p class="ack">Saltbush Medical acknowledges the Gadigal and Wangal peoples of the Eora Nation, the Traditional Custodians of the land where we work, and pays respect to Elders past and present.</p>
+    <p style="color:#B8C6C3;font-size:.85rem">Demo website by <a href="pitch/">Sombrilla Digital</a>. Information on this site is general and is not a substitute for advice from your doctor.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn--secondary" href="tel:+61255506262" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <button class="btn btn--primary" type="button" data-book><svg aria-hidden="true"><use href="#i-cal"/></svg>Book online</button>
+</div>
+
+<!-- Booking: on a live site this dialog is replaced by the clinic's own HotDoc widget code
+     (HotDoc Dashboard > Bookings > Widgets > Lightbox). The "Book online" buttons stay the same. -->
+<dialog class="book" id="book" aria-labelledby="book-title">
+  <div class="book-head">
+    <div><h2 id="book-title">Book an appointment</h2><p>Online booking through HotDoc</p></div>
+    <button class="xbtn" type="button" data-close aria-label="Close booking">&times;</button>
+  </div>
+  <div class="book-body">
+    <span class="book-tag">Demo: the clinic's own HotDoc widget opens here</span>
+    <div id="pracs"></div>
+    <div class="book-done" id="book-done" role="status" aria-live="polite"></div>
+    <p class="fineprint">Prefer to talk to someone? Call <a href="tel:+61255506262" data-track="call">02 5550 6262</a>.</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  // UTM and fbclid are kept for the session so bookings and calls can be matched to an ad.
+  try{var q=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_content','fbclid'].forEach(function(k){if(q.get(k))sessionStorage.setItem(k,q.get(k))})}catch(e){}
+  function track(name,data){
+    window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:name},data||{}));
+    // Meta: health sites may have Lead/Schedule events restricted, so a custom event is used and optimisation runs on landing page views.
+    if(window.fbq)fbq('trackCustom',name,data||{});
+    if(window.gtag)gtag('event',name,data||{});
+  }
+  document.querySelectorAll('[data-track="call"]').forEach(function(a){a.addEventListener('click',function(){track('call_click')})});
+
+  var dlg=document.getElementById('book'),pracs=document.getElementById('pracs'),done=document.getElementById('book-done');
+  var docs=[['Dr Hannah Reid','General Practitioner'],['Dr Arjun Mehta','General Practitioner'],['Dr Mei Lin Zhou','General Practitioner'],['Practice nurse','Kate Doyle, Registered Nurse']];
+  var times=[['Today','3:40pm','4:20pm'],['Today','5:10pm','6:30pm'],['Tomorrow','8:15am','9:30am'],['Tomorrow','11:00am','2:45pm']];
+  function render(only){
+    pracs.innerHTML='';done.classList.remove('show');
+    docs.forEach(function(d,i){
+      if(only&&d[0]!==only)return;
+      var t=times[i],box=document.createElement('div');box.className='prac';
+      box.innerHTML='<b>'+d[0]+'</b><small>'+d[1]+' · Next available '+t[0].toLowerCase()+'</small><div class="slots"></div>';
+      [t[1],t[2]].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='slot';b.textContent=t[0]+' '+s;b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){pracs.querySelectorAll('.slot').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+          done.innerHTML='<strong>'+d[0]+', '+t[0].toLowerCase()+' at '+s+'</strong><br>On the live site HotDoc now asks for the patient\'s details and confirms by text message. Nothing has been booked in this demo.';done.classList.add('show');track('booking_slot_select',{practitioner:d[0]})});
+        box.querySelector('.slots').appendChild(b)});
+      pracs.appendChild(box);
+    });
+    if(only){var all=document.createElement('button');all.type='button';all.className='btn btn--secondary';all.textContent='See all practitioners';all.addEventListener('click',function(){render()});pracs.appendChild(all)}
+  }
+  document.querySelectorAll('[data-book]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();render(el.getAttribute('data-doc'));track('book_online_click',{from:el.closest('section,header,footer,.mbar')?.id||'page'});
+    if(dlg.showModal)dlg.showModal();else location.href='tel:+61255506262';})});
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+
+  // Opening status in the top bar (Sydney time)
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Sydney'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+    var hrs={0:[9,13],6:[8.5,16]},r=hrs[d]||[8,19],open=h>=r[0]&&h<r[1];
+    if(!open){document.getElementById('open-now').textContent='Closed now. Book online any time.';document.querySelector('.dot').style.background='#F4B860'}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

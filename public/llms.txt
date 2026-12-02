@@ -1,0 +1,10 @@
+# Saltbush Medical (demo)
+> Fictional family GP clinic in Marrickville, Sydney, used as a demo by Sombrilla Digital.
+
+- Address: Shop 4, 18 Sample Street, Marrickville NSW 2204
+- Phone: 02 5550 6262
+- Hours: Mon to Fri 8am to 7pm, Sat 8.30am to 4pm, Sun 9am to 1pm
+- Bulk billing: children under 16, concession and DVA card holders
+- Booking: online any time through HotDoc, or by phone
+- Services: general and family health, children's health and immunisation, skin checks, women's health, men's health, chronic condition care plans, mental health plans, vaccines and travel, telehealth
+- Emergencies: call 000. After hours advice: healthdirect 1800 022 222
