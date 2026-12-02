@@ -9,7 +9,8 @@
   --sun:#F6E6C8; --focus:#FFD34E;
   --line:#D3DEDB; --white:#fff;
   --wrap:1180px;
-  --cut:clamp(56px,11vw,170px);   /* height of angled section edges: about 6 degrees on every screen, like Rocksteady */
+  --cut:clamp(56px,11vw,170px);
+  --teal-grad:linear-gradient(135deg,#0A2B30 0%,#124E4B 45%,var(--teal) 100%); /* dark top left to green bottom right */   /* height of angled section edges: about 6 degrees on every screen, like Rocksteady */
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -30,7 +31,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .section{padding:96px 0;position:relative}
 .section--sage{background:var(--sage-50)}
 .section--mint{background:var(--mint)}
-.section--teal{background:var(--teal);color:#fff}
+.section--teal{background:var(--teal-grad);color:#fff}
 .section--plum{background:var(--plum);color:#fff}
 .section--navy{background:var(--navy);color:#fff}
 .section--teal a:not(.btn),.section--plum a:not(.btn),.section--navy a:not(.btn){color:#fff}
@@ -97,7 +98,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 @media (max-width:600px){.nav .btn{display:none}.utility .wrap > span:last-child{display:none}.site-header .wrap{min-height:66px}.logo b{font-size:1.35rem}.logo svg{width:40px;height:40px}}
 
 /* Hero: teal block with an angled bottom, photo in a slanted frame */
-.hero{background:var(--teal);color:#fff;padding:72px 0 calc(var(--cut) + 72px);clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),0 100%)}
+.hero{background:var(--teal-grad);color:#fff;padding:72px 0 calc(var(--cut) + 72px);clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),0 100%)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
 .hero h1{color:#fff;font-size:clamp(2.3rem,4.3vw,3.5rem)}
 .hero .accent,.hero .kicker{color:#A8E3D6}
@@ -145,7 +146,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .service p{color:var(--ink-2);font-size:.98rem;flex:1}
 .service .ico{width:48px;height:46px;display:grid;place-items:center;background:var(--mint);color:var(--teal);margin-bottom:18px;clip-path:polygon(18% 0,100% 0,82% 100%,0 100%)}
 .service .ico svg{width:24px;height:24px}
-.service--teal{background:var(--teal);color:#fff}
+.service--teal{background:var(--teal-grad);color:#fff}
 .service--plum{background:var(--plum);color:#fff}
 .service--sea{background:var(--sea);color:#fff}
 .service--teal p,.service--plum p,.service--sea p{color:rgba(255,255,255,.92)}
@@ -167,7 +168,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 /* Audience cards: tall colour blocks at staggered heights, two-tone photos */
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
 .pcard{display:flex;flex-direction:column;color:#fff;text-align:center}
-.pcard:nth-child(1){background:var(--teal)}
+.pcard:nth-child(1){background:var(--teal-grad)}
 .pcard:nth-child(2){background:var(--plum);margin-top:56px}
 .pcard:nth-child(3){background:var(--sea);margin-top:112px}
 .pcard .duo{position:relative}
@@ -182,7 +183,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 
 /* Doctors: photos in angled colour frames */
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
-.doc .frame{background:var(--teal);margin-bottom:18px;clip-path:polygon(0 0,100% 0,100% 90%,0 100%)}
+.doc .frame{background:var(--teal-grad);margin-bottom:18px;clip-path:polygon(0 0,100% 0,100% 90%,0 100%)}
 .doc:nth-child(2) .frame{background:var(--plum)}
 .doc:nth-child(3) .frame{background:var(--sea)}
 .doc:nth-child(4) .frame{background:var(--navy)}
@@ -196,7 +197,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 
 /* Comments: tilted speech bubbles in colour */
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:start}
-.quote{margin:0;color:#fff;padding:36px 32px 78px;background:var(--teal);clip-path:polygon(0 5%,100% 0,97% 82%,44% 85%,30% 100%,30% 86%,3% 88%)}
+.quote{margin:0;color:#fff;padding:36px 32px 78px;background:var(--teal-grad);clip-path:polygon(0 5%,100% 0,97% 82%,44% 85%,30% 100%,30% 86%,3% 88%)}
 .quote:nth-child(2){background:var(--plum);transform:rotate(1.5deg);margin-top:36px}
 .quote:nth-child(3){background:var(--sea);transform:rotate(-1.5deg)}
 .quote p{font:italic 600 1.4rem/1.3 "Barlow Semi Condensed",sans-serif;color:#fff}
