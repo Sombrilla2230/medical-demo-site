@@ -329,6 +329,37 @@
   </div>
 </section>
 
+<section class="section section--sage" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div>
+      <span class="kicker">Send a message</span>
+      <h2 id="contact-title"><span class="lead-in">A question for reception?</span> <span class="accent">Send us a message.</span></h2>
+      <p>For general questions about appointments, fees, forms or getting records sent. Reception replies within one business day.</p>
+      <p class="contact__note"><strong>Please don't include symptoms or medical details.</strong> To see a doctor, <a href="#" data-book>book online</a>. In an emergency call <a href="tel:000">000</a>.</p>
+    </div>
+    <form class="cform" id="contact-form" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="cform__body">
+        <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+        <div class="field-row">
+          <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+        </div>
+        <div class="field"><label for="c-msg">Your message</label><span class="hint" id="c-msg-hint">General questions only, please. No symptoms or health details.</span><textarea id="c-msg" name="message" rows="4" aria-describedby="c-msg-hint" required></textarea></div>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="fbclid">
+        <p class="cform__error" role="alert" hidden></p>
+        <button class="btn btn--primary" type="submit"><span>Send message</span></button>
+        <p class="cform__fine">We only use your details to reply to this message.</p>
+      </div>
+      <div class="cform__done" hidden tabindex="-1" role="status">
+        <h3>Thanks, your message is in.</h3>
+        <p>Reception will get back to you within one business day. Need us sooner? Call <a href="tel:+61255506262" data-track="call">02 5550 6262</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
 <section class="section section--teal dark cut-top-r" id="visit" aria-labelledby="visit-title">
   <div class="wrap visit">
     <div>
@@ -374,7 +405,7 @@
         <p>ABN 00 000 000 000 (demo)</p>
       </div>
       <div><h3>Clinic</h3><ul><li><a href="#services">Services</a></li><li><a href="#doctors">Our doctors</a></li><li><a href="#fees">Fees</a></li><li><a href="#faq">Questions</a></li></ul></div>
-      <div><h3>Patients</h3><ul><li><a href="#" data-book>Book online</a></li><li><a href="#new">New patients</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Feedback and complaints</a></li></ul></div>
+      <div><h3>Patients</h3><ul><li><a href="#" data-book>Book online</a></li><li><a href="#new">New patients</a></li><li><a href="#">Privacy policy</a></li><li><a href="#contact">Send a message</a></li><li><a href="#">Feedback and complaints</a></li></ul></div>
     </div>
     <p class="ack">Saltbush Medical acknowledges the Gadigal and Wangal peoples of the Eora Nation, the Traditional Custodians of the land where we work, and pays respect to Elders past and present.</p>
     <p style="color:#B8C6C3;font-size:.85rem">Demo website by <a href="pitch/">Sombrilla Digital</a>. Information on this site is general and is not a substitute for advice from your doctor.</p>
@@ -433,6 +464,28 @@
   document.querySelectorAll('[data-book]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();render(el.getAttribute('data-doc'));track('book_online_click',{from:el.closest('section,header,footer,.mbar')?.id||'page'});
     if(dlg.showModal)dlg.showModal();else location.href='tel:+61255506262';})});
   dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+
+  // Contact form: Netlify Forms. General enquiries only, no health details.
+  var cf=document.getElementById('contact-form');
+  if(cf){
+    var cerr=cf.querySelector('.cform__error');
+    try{['utm_source','utm_medium','utm_campaign','utm_content','fbclid'].forEach(function(k){var v=sessionStorage.getItem(k);if(v)cf.elements[k].value=v})}catch(e){}
+    cf.addEventListener('submit',function(e){
+      e.preventDefault();cerr.hidden=true;var f=cf.elements;
+      if(f['bot-field'].value)return;
+      var digits=f.phone.value.replace(/[^0-9+]/g,''),msg='';
+      if(!f.name.value.trim())msg='Add your name so we know who to reply to.';
+      else if(!f.email.value.trim()&&!digits)msg='Add a phone number or an email so we can reply.';
+      else if(f.email.value.trim()&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim()))msg='Check your email address.';
+      else if(digits&&!/^(\+?61|0)[2-478]\d{8}$/.test(digits))msg='Check your phone number. It should look like 0412 345 678.';
+      else if(!f.message.value.trim())msg='Add a short message.';
+      if(msg){cerr.textContent=msg;cerr.hidden=false;return}
+      var btn=cf.querySelector('button[type="submit"]'),label=btn.querySelector('span');btn.disabled=true;label.textContent='Sending…';
+      fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(cf)).toString()})
+        .then(function(r){if(!r.ok)throw new Error(r.status);cf.querySelector('.cform__body').hidden=true;var d=cf.querySelector('.cform__done');d.hidden=false;d.focus();track('contact_submit')})
+        .catch(function(){btn.disabled=false;label.textContent='Send message';cerr.textContent="That didn't send. Please call us on 02 5550 6262.";cerr.hidden=false});
+    });
+  }
 
   // Opening status in the top bar (Sydney time)
   try{

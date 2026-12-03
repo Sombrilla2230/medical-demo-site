@@ -277,3 +277,23 @@ dialog.book::backdrop{background:rgba(20,38,43,.6)}
 .slot[aria-pressed="true"]{background:var(--teal);color:#fff}
 .book-done{display:none;background:var(--sage-50);border-radius:8px;padding:18px;margin-bottom:14px}
 .book-done.show{display:block}
+
+/* Contact form (Netlify Forms). Government-style fields: square, 2px border, yellow focus. */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.contact__note{background:#fff;border-left:4px solid var(--plum);padding:14px 18px;color:var(--ink-2)}
+.cform{background:#fff;border:1px solid var(--line);padding:32px}
+.cform .field{display:flex;flex-direction:column;margin-bottom:18px}
+.cform .field-row{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.cform label{font-weight:600;margin-bottom:6px}
+.cform .hint{color:var(--muted);font-size:.95rem;margin:-2px 0 8px}
+.cform input,.cform textarea{font:inherit;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:0;padding:11px 12px;min-height:52px;width:100%}
+.cform textarea{resize:vertical;min-height:120px}
+.cform input:focus,.cform textarea:focus{outline:3px solid var(--focus);outline-offset:0;box-shadow:inset 0 0 0 2px var(--ink)}
+.cform .btn{margin:6px 0 0 6px}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cform__error{color:#A4262C;font-weight:600;border-left:4px solid #A4262C;padding:6px 12px;margin-bottom:14px}
+.cform__fine{color:var(--muted);font-size:.92rem;margin:16px 0 0}
+.cform__done h3{color:var(--teal-dark)}
+.cform__done:focus{outline:none}
+@media (max-width:900px){.contact{grid-template-columns:1fr;gap:32px}}
+@media (max-width:560px){.cform{padding:22px}.cform .field-row{grid-template-columns:1fr}}
